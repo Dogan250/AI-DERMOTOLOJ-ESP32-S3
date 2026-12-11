@@ -15,8 +15,8 @@
 #include "lwip/netdb.h"
 
 // --- KENDİ WIFI BİLGİLERİNİ GİR ---
-#define WIFI_ADI      "TurkTelekom_TP9860"
-#define WIFI_SIFRESI  "MTm3rbxnVJ4v"
+#define WIFI_ADI      "INTERNET ADINIZI WIFI ADINIZI GIRIN BURAYA"
+#define WIFI_SIFRESI  "WIFI SIFRENIZI GIRIN BURAYA"
 
 #define MQTT_SUNUCU   "broker.hivemq.com"
 #define MQTT_PORT     "1883"
